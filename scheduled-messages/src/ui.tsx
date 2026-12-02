@@ -211,7 +211,6 @@ export function createTimeControls(
             event.stopPropagation();
             void submit();
           }}
-          onKeyDown={(event) => event.stopPropagation()}
         >
           <DateTime
             initialTime={initialTime}

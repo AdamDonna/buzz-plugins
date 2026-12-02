@@ -384,8 +384,7 @@ function createTimeControls(React, ui, owner) {
 				event.preventDefault();
 				event.stopPropagation();
 				submit();
-			},
-			onKeyDown: (event) => event.stopPropagation()
+			}
 		}, /* @__PURE__ */ React.createElement(DateTime, {
 			initialTime,
 			disabled: busy,
@@ -453,8 +452,7 @@ function createQueueView(React, ui, owner) {
 			}
 		}, /* @__PURE__ */ React.createElement("div", {
 			style: stack,
-			onSubmit: (event) => event.stopPropagation(),
-			onKeyDown: (event) => event.stopPropagation()
+			onSubmit: (event) => event.stopPropagation()
 		}, /* @__PURE__ */ React.createElement(Editor, {
 			item: editorRef,
 			sendAt,
@@ -930,7 +928,7 @@ function apply(ctx) {
 			onOpenChange: (open) => {
 				if (!open) setDialog(void 0);
 			}
-		}, /* @__PURE__ */ React.createElement("div", { onKeyDown: (event) => event.stopPropagation() }, /* @__PURE__ */ React.createElement(ActiveQueue, {
+		}, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement(ActiveQueue, {
 			queue,
 			live,
 			openTarget: (target) => openConversation(queue, target, () => setDialog(void 0), live)

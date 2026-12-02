@@ -359,7 +359,7 @@ export function apply(ctx: Context) {
               if (!open) setDialog(undefined);
             }}
           >
-            <div onKeyDown={(event) => event.stopPropagation()}>
+            <div>
               <ActiveQueue
                 queue={queue}
                 live={live}

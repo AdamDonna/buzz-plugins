@@ -97,7 +97,6 @@ export function createQueueView(
         <div
           style={stack}
           onSubmit={(event) => event.stopPropagation()}
-          onKeyDown={(event) => event.stopPropagation()}
         >
           <Editor
             item={editorRef}
